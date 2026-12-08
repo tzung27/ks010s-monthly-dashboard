@@ -172,8 +172,7 @@ const DATA_202611 = {
       {id:"A085", date:"2026-11-17", client:"根基營造", service:"是否能使用 PowerShell 查，查的是「OneDrive 網址」還是「檔案/資料夾已建立的分享連結」", virtual:3000, actual:0, category:"M365", note:""},
       {id:"A086", date:"2026-11-17", client:"志聖工業", service:"M365 服務中斷", virtual:1000, actual:0, category:"M365", note:""},
       {id:"A087", date:"2026-11-17", client:"香林企業", service:"Microsoft Defender for Office 365 方案 1 除了指派授權，還有其他地方可以做設定嗎？", virtual:5000, actual:0, category:"M365", note:""},
-      {id:"A088", date:"2026-11-17", client:"海柏特", service:"為何雲端當機會破壞本機端的離線快取授權？
-若未來再次發生微軟雲端異常或處於無網路環境，客戶端應如何設定或採取何種配套措施", virtual:3000, actual:0, category:"M365", note:""},
+      {id:"A088", date:"2026-11-17", client:"海柏特", service:"為何雲端當機會破壞本機端的離線快取授權？若未來再次發生微軟雲端異常或處於無網路環境，客戶端應如何設定或採取何種配套措施", virtual:3000, actual:0, category:"M365", note:""},
       {id:"A089", date:"2026-11-17", client:"Vala", service:"地端 AD 取代方案", virtual:3000, actual:0, category:"M365", note:""},
       {id:"A090", date:"2026-11-17", client:"建國工程", service:"Exchange Hybrid 無法將信箱轉移至 Exchange Online", virtual:1000, actual:0, category:"M365", note:""},
       {id:"A091", date:"2026-11-17", client:"Vala", service:"如何查詢下載 PIR 報告存檔", virtual:1000, actual:0, category:"M365", note:""},
