@@ -7071,5 +7071,23 @@ function apfSvgDownload() {
 })();
 
 </script>
+
+<!-- ── 回到頂端按鈕 ── -->
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="回到頂端" style="
+  display:none;position:fixed;bottom:28px;right:28px;z-index:9000;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:#1E3A5F;color:#fff;font-size:20px;line-height:1;
+  box-shadow:0 4px 14px rgba(0,0,0,.25);transition:opacity .25s,transform .25s;
+  align-items:center;justify-content:center;
+">↑</button>
+<script>
+(function(){
+  var btn=document.getElementById('back-to-top');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>300){btn.style.display='flex';}
+    else{btn.style.display='none';}
+  });
+})();
+</script>
 </body>
 </html>
