@@ -16,6 +16,7 @@
 <script src="data-202608.js"></script>
 <script src="data-202609.js"></script>
 <script src="data-202610.js"></script>
+<script src="data-202611.js"></script>
 <script src="data-certs.js"></script>
 <script src="data-asp.js"></script>
 <script src="data-iur.js"></script>
@@ -3266,6 +3267,7 @@ function getAllData(){
   stored['2026-08']=DATA_202608;
   stored['2026-09']=DATA_202609;
   stored['2026-10']=DATA_202610;
+  stored['2026-11']=DATA_202611;
   return stored;
 }
 
@@ -3453,6 +3455,25 @@ function getHighlightsAndImprovements(period){
         'William 育嬰期間 Kaspersky 客戶維護需明確分工，避免客戶服務斷層',
         'Nick 本月暫無案件紀錄，需確認服務管線狀態，必要時重新分配案件資源'
       ]
+    },
+    '2026-11':{
+      report:`2026年11月，KS010S 部門完成 293 件服務案件（Aaron 132 件、Denny 69 件、Lucas 29 件、Adobe 63 件），合計虛擬產值 NT$756,700，實際收費 NT$33,333。Aaron 取得 AI-300 MLOps 工程師助理認證，並主導多場展碁 Copilot 使用情境展演；Denny 完成彰銀 SSL 憑證更新到場與多項漏洞處理，華航 MDM SSO 整合服務持續推進；Lucas 協助香繼光 Azure 完整環境建置教學（NT$40,000），虛擬產值達 NT$190,000；Adobe 參加 AI Creator Link 2026 大型活動，深化 Firefly/Acrobat AI 技術知識。William 育嬰留職停薪中，Nick 本月無案件。`,
+      highlights: [
+        'Aaron：131 件 M365 支援 + AI-300 認證取得，虛擬產值 NT$268,000',
+        'Aaron：主導展碁 Copilot 使用情境展演 6 場（Chat/郵件/Teams/Excel/PowerPoint/Agent）',
+        'Aaron：協助中鋼構 Copilot 使用者及管理者教育訓練各一場',
+        'Denny：彰銀 MDM SSL 憑證更新到場、Apache/Openssh/PHP 漏洞處理',
+        'Denny：華航 MDM 報表設置（NT$25,000）+ SSO 整合維護到場',
+        'Denny：實際收費 NT$33,333（彰銀 NT$8,333 + 華航 NT$25,000）',
+        'Lucas：香繼光 Azure VM/防火牆/堡壘完整環境建置（NT$40,000）',
+        'Lucas：處理 29 件 Azure 技術支援，虛擬產值 NT$190,000',
+        'Adobe：Adobe AI Creator Link 2026 活動參加，掌握 Firefly/Acrobat Studio AI 最新發展'
+      ],
+      improvements: [
+        'William 育嬰留職停薪至 2026/12/31，相關客戶服務需持續確認分工',
+        'Nick 本月無案件紀錄，需確認服務管線狀態',
+        '11/13 M365 大規模服務中斷影響多家客戶，建議完善事件通報流程'
+      ]
     }
   };
   return map[period]||{
@@ -3465,8 +3486,8 @@ function getHighlightsAndImprovements(period){
 // ─────────────────────────────────────────────────────────────
 // State
 // ─────────────────────────────────────────────────────────────
-let selectedPeriods=['2026-10'];
-let currentPeriod='2026-10'; // always = selectedPeriods last element
+let selectedPeriods=['2026-11'];
+let currentPeriod='2026-11'; // always = selectedPeriods last element
 let filteredCases=[];
 let currentPage=1;
 const PAGE_SIZE=50;
@@ -5966,6 +5987,24 @@ const MR3_DEFAULTS = {
       Adobe:['Adobe Enterprise 技術支援','Firefly AI 全系列深度研究','SOP/FAQ/技術文件體系建立','AI 工具全面導入工作流程'],
     }
   },
+  '2026-11':{
+    aiItems:[
+      {icon:'🏅',title:'AI-300 MLOps 認證新取得',sub:'Aaron 取得 AI-300 機器學習實踐組 MLOps 工程師助理認證',color:'#3B82F6'},
+      {icon:'🤖',title:'Copilot 展演全面推進',sub:'Aaron 主導展碁 Copilot 使用情境展演 6 場（Chat/郵件/Teams/Excel/PowerPoint/Agent）',color:'#6366F1'},
+      {icon:'🏢',title:'中鋼構 Copilot 教育訓練',sub:'Aaron 完成中鋼構 Copilot 使用者及管理者教育訓練各一場，服務虛擬產值 NT$10,000',color:'#06B6D4'},
+      {icon:'☁️',title:'Azure 香繼光建置里程碑',sub:'Lucas 完成香繼光 VM/防火牆/堡壘完整環境建置教學，單案虛擬產值 NT$40,000',color:'#F59E0B'},
+      {icon:'🤖',title:'Adobe AI Creator Link 2026',sub:'Adobe 參加 Adobe AI Creator Link 2026，深化 Firefly/Acrobat Studio/Claude×Adobe AI 技術',color:'#EF4444'},
+      {icon:'🌱',title:'William 育嬰留職停薪',sub:'William 育嬰留職停薪（2026/10/12–2026/12/31），預計 2027/01 回歸',color:'#6B7280'},
+    ],
+    memberTasks:{
+      Aaron:['Copilot 展演（展碁系列）','中鋼構 Copilot 教育訓練','AI-300 認證取得','M365 技術支援 131 件'],
+      Denny:['彰銀 MDM SSL 憑證更新','華航 MDM SSO 整合','漏洞處理（Apache/Openssh/PHP）','Trend Micro 技術支援 20 件'],
+      William:['育嬰留職停薪（2026/10/12–2026/12/31）','','',''],
+      Lucas:['香繼光 Azure 完整環境建置','Azure OpenAI 配額諮詢','安心食品 EA 搬遷規格討論','Azure 技術支援 29 件'],
+      Nick:['本月暫無案件紀錄','','',''],
+      Adobe:['Adobe AI Creator Link 2026 參加','Adobe 企業技術案件 60+ 件','深化 Firefly/Acrobat Studio AI 知識','Adobe×Claude MCP 整合技術掌握'],
+    }
+  },
 };
 
 const MR3_ACTUAL_LABELS = {
@@ -5979,6 +6018,7 @@ const MR3_ACTUAL_LABELS = {
   '2026-08':{Denny:'華航+彰銀+凱基+永紐',William:'台中關稅局+台設院+量趨'},
   '2026-09':{Denny:'Apple MDM 核心客戶',William:'卡巴斯基收費服務'},
   '2026-10':{Denny:'Apple MDM 核心客戶（彰銀＋華航）'},
+  '2026-11':{Denny:'Apple MDM 核心客戶（彰銀＋華航）'},
 };
 
 let mr3EditMode=false;

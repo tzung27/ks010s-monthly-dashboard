@@ -1,6 +1,6 @@
 // ─────────────────────────────────────────────────────────────
 // Microsoft 認證追蹤資料（依 2026-11 更新）
-// Allen=14, Nick=11, Lucas=18, Aaron=16, Jimmy=4 → 合計63
+// Allen=14, Nick=11, Lucas=18, Aaron=17, Jimmy=4 → 合計64
 // ─────────────────────────────────────────────────────────────
 const CERT_MEMBERS_LIST = ['Allen', 'Nick', 'Lucas', 'Aaron', 'Jimmy'];
 
@@ -27,7 +27,7 @@ const CERT_DATA_DEFAULT = [
   { id:'CR019', name:'Power Platform Developer Associate',                    code:'PL-400', expiry:'',           csa:'AI Business Solutions', cat1:'Power Platform',     cat2:'Business Applications/Digital & App Innovation',  note:'',             Allen:0, Nick:1, Lucas:0, Aaron:0, Jimmy:0 },
   { id:'CR020', name:'Power Platform Solution Architect Expert',              code:'PL-600', expiry:'',           csa:'AI Business Solutions', cat1:'Power Platform',     cat2:'Business Applications',                           note:'',             Allen:0, Nick:1, Lucas:0, Aaron:0, Jimmy:0 },
   { id:'CR021', name:'Azure Data Scientist Associate',                        code:'DP-100', expiry:'2026-08-01', csa:'Cloud & AI Platforms',  cat1:'Data & AI',          cat2:'Data & AI',                                       note:'',             Allen:0, Nick:1, Lucas:0, Aaron:0, Jimmy:0 },
-  { id:'CR022', name:'機器學習實踐組 MLOps 工程師助理',                        code:'AI-300', expiry:'',           csa:'Cloud & AI Platforms',  cat1:'Data & AI',          cat2:'Data & AI',                                       note:'取代 DP-100',  Allen:0, Nick:0, Lucas:0, Aaron:0, Jimmy:0 },
+  { id:'CR022', name:'機器學習實踐組 MLOps 工程師助理',                        code:'AI-300', expiry:'',           csa:'Cloud & AI Platforms',  cat1:'Data & AI',          cat2:'Data & AI',                                       note:'取代 DP-100',  Allen:0, Nick:0, Lucas:0, Aaron:1, Jimmy:0 },
   { id:'CR023', name:'Azure Data Engineer Associate',                         code:'DP-203', expiry:'expired',    csa:'Cloud & AI Platforms',  cat1:'Data & AI',          cat2:'Data & AI',                                       note:'已過期',       Allen:0, Nick:0, Lucas:0, Aaron:1, Jimmy:0 },
   { id:'CR024', name:'(DP-300 取代 DP-208)',                                  code:'DP-300', expiry:'',           csa:'Cloud & AI Platforms',  cat1:'Data & AI',          cat2:'Data & AI',                                       note:'取代 DP-208',  Allen:0, Nick:0, Lucas:0, Aaron:0, Jimmy:1 },
   { id:'CR025', name:'Azure Cosmos DB Developer Specialty',                   code:'DP-420', expiry:'',           csa:'Cloud & AI Platforms',  cat1:'Data & AI',          cat2:'Data & AI',                                       note:'',             Allen:0, Nick:0, Lucas:1, Aaron:0, Jimmy:0 },
@@ -40,7 +40,7 @@ const CERT_DATA_DEFAULT = [
   { id:'CR770063', name:'GitHub Copilot Certification',                       code:'GH-300', expiry:'',           csa:'Cloud & AI Platforms',  cat1:'Data and AI',        cat2:'Copilot',                                         note:'',             Allen:1, Nick:0, Lucas:1, Aaron:1, Jimmy:0 },
   { id:'CR832320', name:'Developing AI-Enabled Database Solutions',           code:'DP-800', expiry:'',           csa:'Cloud & AI Platforms',  cat1:'Data and AI',        cat2:'Database AI',                                     note:'',             Allen:0, Nick:0, Lucas:1, Aaron:0, Jimmy:0 },
 ];
-// 驗證合計: Allen=14, Nick=11, Lucas=18, Aaron=16, Jimmy=4 → 63
+// 驗證合計: Allen=14, Nick=11, Lucas=18, Aaron=17, Jimmy=4 → 64
 
 function _mergeCertDefaults(d){
   const ids=new Set(d.map(r=>r.id));
